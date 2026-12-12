@@ -1,20 +1,15 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Premium Connect directory
 
-# Run and deploy your AI Studio app
+A static React/Vite directory. No database, backend, admin panel or authentication is used.
 
-This contains everything you need to run your app locally.
+## Manage listings
 
-View your app in AI Studio: https://ai.studio/apps/640d6b75-e938-461a-9123-a09f37c70cf8
+Edit `src/data/communities.js`. Add, edit, or remove objects in the exported array. Use only genuine invitation links. Set `platform` to `telegram` or `whatsapp`, `type` to `channel` or `group`, and `published` to `false` to hide a listing. `order` controls position within its section. `category`, `keywords`, `memberCount` (real counts only), and `featured` are optional. Images can be HTTPS URLs or files in `public/`. Changes require rebuilding and deploying the static site.
 
-## Run Locally
+The WhatsApp URL is the existing redirect URL, not a direct WhatsApp invite. The Telegram link is the previously used channel URL. Verify both destinations and ownership before publishing; the app cannot verify external invite validity.
 
-**Prerequisites:**  Node.js
+## Development and deployment
 
+Run `npm install`, `npm run dev`, `npm run lint`, and `npm run build`. Deploy the resulting `dist/` directory to any static host. Section links use `/#telegram` and `/#whatsapp`.
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Age confirmation is stored in localStorage on the visitor's device. This is a self-declaration, not identity or age verification; it does not protect source code or URLs from direct access. The under-18 exit blocks the listings in the current page session. External images and invitation links are hosted by third parties and availability is outside the site's control.
