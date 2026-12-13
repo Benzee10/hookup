@@ -40,7 +40,7 @@ export const communities = [
     platform: 'whatsapp',
     type: 'group',
     description: "Exclusive hub for adult entertainment, trending clips, and mature discussions.",
-    image: '/images/whatsapp-community.svg',
+    image: 'https://kl.phncdn.com/pics/gifs/046/529/141/(m=ldpwiqacxtE_Ai)(mh=Lvnf7fA6OCVCaQJD)46529141b.gif?hdnea=st=1797134051~exp=1797141251~hdl=-1~hmac=4b78f7092515a9f2659123f34993e5bc23370816',
     category: 'Community',
     inviteUrl: 'https://chat.whatsapp.com/JIBfB24ju2L8BxgmZtB72T?s=cl&p=a&iam=2',
     featured: false,
